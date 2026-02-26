@@ -1,0 +1,26 @@
+# Label mapping
+# Format: index	class_name
+0	MITM (ARP spoofing + DNS) Attack
+1	OS Fingerprinting attack
+2	Backdoor_attack
+3	DDoS UDP Flood Attacks
+4	DDoS TCP SYN Flood Attacks
+5	Ransomware attack
+6	Port Scanning attack
+7	DDoS ICMP Flood Attacks
+8	XSS attacks
+9	Uploading attack
+10	SQL injection attack
+11	DDoS HTTP Flood Attacks
+12	Heart_Rate
+13	Vulnerability scanner attack
+14	Modbus
+15	Password attacks
+16	phValue
+17	Flame_Sensor
+18	Distance
+19	IR_Receiver
+20	Soil_Moisture
+21	Sound_Sensor
+22	Temperature_and_Humidity
+23	Water_Level

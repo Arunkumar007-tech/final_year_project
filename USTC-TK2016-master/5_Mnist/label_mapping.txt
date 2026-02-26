@@ -1,0 +1,12 @@
+0: nonvpn_chat
+1: nonvpn_email
+2: nonvpn_file_transfer
+3: nonvpn_p2p
+4: nonvpn_streaming
+5: nonvpn_voip
+6: vpn_bittorrent
+7: vpn_chat
+8: vpn_email
+9: vpn_file_transfer
+10: vpn_streaming
+11: vpn_voip

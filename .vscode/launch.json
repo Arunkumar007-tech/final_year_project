@@ -1,0 +1,49 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python: train_search.py",
+            "type": "python",
+            "request": "launch",
+            "program": "E:\\Project R1\\pdarts-master\\train_search.py",
+            "console": "integratedTerminal",
+            "justMyCode": true,
+            "args": [
+                "--tmp_data_dir",
+                "E:\\Project R1\\Processed_IDX\\ustc_tfc",
+                "--save",
+                "search_scenario_B",
+                "--batch_size",
+                "16",
+                "--workers",
+                "0",
+                "--epochs",
+                "25",
+                "--init_channels",
+                "16",
+                "--dropout_rate",
+                "0.0",
+                "--dropout_rate",
+                "0.5",
+                "--dropout_rate",
+                "0.5",
+                "--add_layers",
+                "0",
+                "--add_layers",
+                "6",
+                "--add_layers",
+                "12",
+                "--note",
+                "paper_replication",
+                "--train_images_file",
+                "ustc_tfc_train_images.idx",
+                "--train_labels_file",
+                "ustc_tfc_train_labels.idx",
+                "--test_images_file",
+                "ustc_tfc_test_images.idx",
+                "--test_labels_file",
+                "ustc_tfc_test_labels.idx"
+            ]
+        }
+    ]
+}

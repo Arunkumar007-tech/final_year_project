@@ -1,0 +1,13 @@
+2026-02-18 15:24:51,405 args = Namespace(workers=0, batch_size=16, learning_rate=0.025, learning_rate_min=0.0, momentum=0.9, weight_decay=0.0003, report_freq=50, epochs=3, init_channels=16, layers=5, cutout=False, cutout_length=16, drop_path_prob=0.3, save='search_scenario_Bsearch-paper_replication-20260218-152451', seed=2, grad_clip=5, train_portion=0.5, arch_learning_rate=0.0006, arch_weight_decay=0.001, tmp_data_dir='E:\\Project R1\\Processed_IDX\\ustc_tfc', note='paper_replication', dropout_rate=['0.0', '0.5', '0.5'], add_width=['0'], add_layers=['0', '0', '6', '12'], num_classes=10, in_channels=1, train_images_file='ustc_tfc_train_images.idx', train_labels_file='ustc_tfc_train_labels.idx', test_images_file='t10k-images-idx3-ubyte', test_labels_file='t10k-labels-idx1-ubyte')
+2026-02-18 15:24:52,339 param size = 1.275194MB
+2026-02-18 15:24:52,355 Epoch: 0 lr: 1.406250e-02
+2026-02-18 15:24:54,281 TRAIN Step: 000 Objs: 2.586156e+00 R1: 0.000000 R5: 43.750000
+2026-02-18 15:25:24,187 TRAIN Step: 050 Objs: 1.396628e+00 R1: 55.514706 R5: 92.156863
+2026-02-18 15:25:53,056 TRAIN Step: 100 Objs: 1.189892e+00 R1: 59.777228 R5: 95.482673
+2026-02-18 15:26:28,804 TRAIN Step: 150 Objs: 1.073685e+00 R1: 62.582781 R5: 96.481788
+2026-02-18 15:26:58,365 TRAIN Step: 200 Objs: 9.742878e-01 R1: 64.863184 R5: 97.263682
+2026-02-18 15:27:29,952 TRAIN Step: 250 Objs: 9.060714e-01 R1: 66.932271 R5: 97.684263
+2026-02-18 15:28:08,962 TRAIN Step: 300 Objs: 8.450916e-01 R1: 68.438538 R5: 98.048173
+2026-02-18 15:28:53,604 TRAIN Step: 350 Objs: 7.934147e-01 R1: 69.889601 R5: 98.290598
+2026-02-18 15:29:28,453 TRAIN Step: 400 Objs: 7.398614e-01 R1: 71.617830 R5: 98.488155
+2026-02-18 15:29:58,410 TRAIN Step: 450 Objs: 7.044421e-01 R1: 72.754989 R5: 98.655765

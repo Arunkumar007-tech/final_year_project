@@ -1,0 +1,14 @@
+# Label mapping
+# Format: index	class_name
+0	Nonvpn_chat
+1	Nonvpn_email
+2	Nonvpn_file_transfer
+3	Nonvpn_p2p
+4	Nonvpn_streaming
+5	Nonvpn_voip
+6	Vpn_chat
+7	Vpn_email
+8	Vpn_file_transfer
+9	Vpn_p2p
+10	Vpn_streaming
+11	Vpn_voip

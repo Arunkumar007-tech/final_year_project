@@ -1,0 +1,12 @@
+# Label mapping
+# Format: index	class_name
+0	Facetime
+1	BitTorrent
+2	Outlook
+3	Skype
+4	Gmail
+5	MySQL
+6	FTP
+7	WorldOfWarcraft
+8	SMB-1
+9	Weibo-1
